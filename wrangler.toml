@@ -1,0 +1,11 @@
+name = "opus-tele-monitor"
+main = "worker.py"
+compatibility_date = "2025-12-01"
+compatibility_flags = ["python_workers"]
+
+[triggers]
+crons = ["* * * * *"]  # every 1 minute
+
+[[kv_namespaces]]
+binding = "KV"
+id = "f3b0571851724aa68ea0cc978aa3b4f0"
